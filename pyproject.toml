@@ -1,5 +1,5 @@
 [project]
-name = "chain-of-thought-mcp"
+name = "iflow-mcp_beverm2391-chain-of-thought-mcp"
 version = "0.1.0"
 description = "A MCP server that uses Groq's API to call LLMs which expose raw chain-of-thought tokens."
 readme = "README.md"
@@ -7,7 +7,11 @@ requires-python = ">=3.10"
 dependencies = [
     "groq>=0.20.0",
     "mcp[cli]>=1.5.0",
+    "python-dotenv>=1.0.0",
 ]
+
+[project.scripts]
+chain-of-thought-mcp = "server:main"
 
 [dependency-groups]
 dev = [

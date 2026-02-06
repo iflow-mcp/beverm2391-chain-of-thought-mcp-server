@@ -364,3 +364,6 @@ async def chain_of_thought(prompt: str) -> str:
 
 if __name__ == "__main__":
     mcp.run(transport='stdio')
+
+def main():
+    mcp.run(transport='stdio')
